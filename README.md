@@ -56,7 +56,7 @@ airflow dags backfill week4_2026201137 -s 2026-11-01 -e 2026-11-07   # (Airflow 
 - [x] `REPORT.md` (python -m src.report) + "maraqlı məsləhətlər" bölməsi (≥2, hər biri 1 cümlə)
 - [x] `DECISIONS.md`, `AI_USAGE.md`
 - [ ] `screenshots/`: terminalda `whoami`, `date` və ID; idempotentlik (COUNT(*) 2 dəfə eyni); Airflow qraf görünüşü, 7 uğurlu run, bir taskın logu (DAG adı `week4_2026201137`)
-- [ ] GitHub: `de-w4-2026201137`, növbəti dərsdən 1 gün əvvəl
+- [x] GitHub: https://github.com/shahla0004/de-w4-2026201137 (publik repo, `main` budağı)
 
 ## Təklif olunan commit ardıcıllığı
 ```bash
