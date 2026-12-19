@@ -1,5 +1,6 @@
 """CLI:  python -m src.pipeline --date 2026-11-03
         python -m src.pipeline --start 2026-11-01 --end 2026-11-07
+        python -m src.pipeline --date 2026-11-03 --prove      # idempotentlik sübutu
 Müdafiə üçün:  --max-attempts 3 --base-delay 0.5 --timeout 2
 """
 import argparse, datetime as dt, logging
@@ -21,6 +22,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date")
     ap.add_argument("--start"); ap.add_argument("--end")
+    ap.add_argument("--prove", action="store_true", help="eyni günü 2 dəfə işə sal, COUNT(*) göstər")
     ap.add_argument("--max-attempts", type=int); ap.add_argument("--base-delay", type=float)
     ap.add_argument("--max-delay", type=float); ap.add_argument("--timeout", type=float)
     a = ap.parse_args()
@@ -41,7 +43,15 @@ def main():
         days = [a.date or dt.date.today().isoformat()]
 
     for day in days:
-        run_day(day)
+        if a.prove:
+            print(f"\n=== {day}: 1-ci işə salma ===")
+            run_day(day); c1 = load.count_rows(); print(f"COUNT(*) = {c1}")
+            print(f"=== {day}: 2-ci işə salma (eyni gün) ===")
+            run_day(day); c2 = load.count_rows(); print(f"COUNT(*) = {c2}")
+            print("NƏTİCƏ:", "idempotentdir (dəyişmədi)" if c1 == c2 else "XƏTA: say dəyişdi!")
+            log.info("PROVE date=%s first=%d second=%d idempotent=%s", day, c1, c2, c1 == c2)
+        else:
+            run_day(day)
     log.info("DONE days=%d table_count=%d", len(days), load.count_rows())
 
 
