@@ -1,0 +1,5 @@
+requests
+tenacity         # bonus: retry-ı kitabxana ilə müqayisə
+# Parquet + DuckDB üçün ayrıca DuckDB CLI (duckdb.exe) lazımdır:
+# https://github.com/duckdb/duckdb/releases
+# DAG üçün (Linux/WSL/Docker): apache-airflow
