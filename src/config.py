@@ -23,3 +23,27 @@ GOLD = DATA_DIR / "gold"
 DB_PATH = DATA_DIR / "warehouse.duckdb"
 LOG_FILE = ROOT / "logs" / "pipeline.log"
 
+
+def _find_duckdb() -> str:
+    """DuckDB CLI (duckdb.exe) yolunu tapır: DUCKDB_EXE env və ya PATH və ya standart quraşdırma yeri."""
+    exe = os.getenv("DUCKDB_EXE")
+    if exe and Path(exe).exists():
+        return exe
+    found = shutil.which("duckdb")
+    if found:
+        return found
+    candidates = [
+        Path(os.environ.get("LOCALAPPDATA", "")) / "Programs" / "duckdb" / "duckdb.exe",
+        Path("C:/duckdb/duckdb.exe"),
+        ROOT / "tools" / "duckdb.exe",
+    ]
+    for c in candidates:
+        if c.exists():
+            return str(c)
+    raise FileNotFoundError(
+        "duckdb.exe tapılmadı. DUCKDB_EXE env dəyişəni ilə yolunu göstərin və ya "
+        "https://github.com/duckdb/duckdb/releases ünvanından yükləyin."
+    )
+
+
+DUCKDB_BIN = _find_duckdb()
