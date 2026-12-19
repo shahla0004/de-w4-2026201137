@@ -2,7 +2,7 @@
 
 Tələbə: Həsənova Şəhla (M2026201137)
 
-Mənbə: `logs/pipeline.log` (bütün işə salmalar: günlük testlər, idempotentlik sübutu, Airflow backfill).
+Mənbə: `logs/pipeline.log` (bütün işə salmalar: günlük testlər və idempotentlik sübutu).
 Şəhər: Quba.
 
 ## 1. Sorğu statistikası (logdan)

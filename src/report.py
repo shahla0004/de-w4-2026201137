@@ -38,7 +38,7 @@ def main():
 
 Tələbə: {config.STUDENT_NAME} (M{config.STUDENT_ID})
 
-Mənbə: `logs/pipeline.log` (bütün işə salmalar: günlük testlər, idempotentlik sübutu, Airflow backfill).
+Mənbə: `logs/pipeline.log` (bütün işə salmalar: günlük testlər və idempotentlik sübutu).
 Şəhər: {', '.join(c[0] for c in city)}.
 
 ## 1. Sorğu statistikası (logdan)
