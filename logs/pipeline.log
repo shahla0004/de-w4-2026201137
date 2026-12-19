@@ -1,0 +1,139 @@
+2026-12-19 22:34:08,145 INFO START id=2026201137 max_attempts=8 base_delay=1.00 max_delay=20.0 timeout=5.0
+2026-12-19 22:34:08,150 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 elapsed=0.000
+2026-12-19 22:34:08,186 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 elapsed=0.032
+2026-12-19 22:34:08,200 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:08,216 INFO HTTP date=2026-11-03 page=4 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:08,232 INFO HTTP date=2026-11-03 page=5 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:08,232 INFO EXTRACT date=2026-11-03 pages=5
+2026-12-19 22:34:08,290 INFO SILVER date=2026-11-03 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-03\readings.parquet
+2026-12-19 22:34:08,423 INFO GOLD date=2026-11-03 rows=4
+2026-12-19 22:34:08,682 INFO LOAD date=2026-11-03 upserted=4 table_count=4
+2026-12-19 22:34:08,795 INFO DONE days=1 table_count=4
+2026-12-19 22:34:09,016 INFO START id=2026201137 max_attempts=8 base_delay=1.00 max_delay=20.0 timeout=5.0
+2026-12-19 22:34:09,033 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:09,050 INFO HTTP date=2026-11-03 page=2 attempt=1 status=503 elapsed=0.016
+2026-12-19 22:34:09,050 WARNING RETRY date=2026-11-03 page=2 attempt=1 reason=503 wait=0.85
+2026-12-19 22:34:09,926 INFO HTTP date=2026-11-03 page=2 attempt=2 status=503 elapsed=0.016
+2026-12-19 22:34:09,926 WARNING RETRY date=2026-11-03 page=2 attempt=2 reason=503 wait=0.69
+2026-12-19 22:34:10,640 INFO HTTP date=2026-11-03 page=2 attempt=3 status=200 elapsed=0.016
+2026-12-19 22:34:10,656 INFO HTTP date=2026-11-03 page=3 attempt=1 status=503 elapsed=0.015
+2026-12-19 22:34:10,656 WARNING RETRY date=2026-11-03 page=3 attempt=1 reason=503 wait=0.52
+2026-12-19 22:34:11,182 INFO HTTP date=2026-11-03 page=3 attempt=2 status=200 elapsed=0.000
+2026-12-19 22:34:11,204 INFO HTTP date=2026-11-03 page=4 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:11,220 INFO HTTP date=2026-11-03 page=5 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:11,220 INFO EXTRACT date=2026-11-03 pages=5
+2026-12-19 22:34:11,290 INFO SILVER date=2026-11-03 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-03\readings.parquet
+2026-12-19 22:34:11,420 INFO GOLD date=2026-11-03 rows=4
+2026-12-19 22:34:11,670 INFO LOAD date=2026-11-03 upserted=4 table_count=4
+2026-12-19 22:34:11,793 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:11,809 INFO HTTP date=2026-11-03 page=2 attempt=1 status=429 elapsed=0.016
+2026-12-19 22:34:11,809 WARNING RETRY date=2026-11-03 page=2 attempt=1 reason=429 wait=2.15
+2026-12-19 22:34:13,977 INFO HTTP date=2026-11-03 page=2 attempt=2 status=200 elapsed=0.016
+2026-12-19 22:34:13,993 INFO HTTP date=2026-11-03 page=3 attempt=1 status=429 elapsed=0.015
+2026-12-19 22:34:13,995 WARNING RETRY date=2026-11-03 page=3 attempt=1 reason=429 wait=2.27
+2026-12-19 22:34:16,290 INFO HTTP date=2026-11-03 page=3 attempt=2 status=200 elapsed=0.031
+2026-12-19 22:34:16,305 INFO HTTP date=2026-11-03 page=4 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:16,321 INFO HTTP date=2026-11-03 page=5 attempt=1 status=503 elapsed=0.015
+2026-12-19 22:34:16,321 WARNING RETRY date=2026-11-03 page=5 attempt=1 reason=503 wait=0.86
+2026-12-19 22:34:17,187 INFO HTTP date=2026-11-03 page=5 attempt=2 status=200 elapsed=0.000
+2026-12-19 22:34:17,187 INFO EXTRACT date=2026-11-03 pages=5
+2026-12-19 22:34:17,250 INFO SILVER date=2026-11-03 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-03\readings.parquet
+2026-12-19 22:34:17,370 INFO GOLD date=2026-11-03 rows=4
+2026-12-19 22:34:17,607 INFO LOAD date=2026-11-03 upserted=4 table_count=4
+2026-12-19 22:34:17,719 INFO PROVE date=2026-11-03 first=4 second=4 idempotent=True
+2026-12-19 22:34:17,825 INFO DONE days=1 table_count=4
+2026-12-19 22:34:18,035 INFO START id=2026201137 max_attempts=8 base_delay=1.00 max_delay=20.0 timeout=5.0
+2026-12-19 22:34:18,037 INFO HTTP date=2026-11-01 page=1 attempt=1 status=429 elapsed=0.016
+2026-12-19 22:34:18,037 WARNING RETRY date=2026-11-01 page=1 attempt=1 reason=429 wait=2.40
+2026-12-19 22:34:20,435 INFO HTTP date=2026-11-01 page=1 attempt=2 status=200 elapsed=0.000
+2026-12-19 22:34:20,440 INFO HTTP date=2026-11-01 page=2 attempt=1 status=200 elapsed=0.000
+2026-12-19 22:34:20,458 INFO HTTP date=2026-11-01 page=3 attempt=1 status=503 elapsed=0.031
+2026-12-19 22:34:20,458 WARNING RETRY date=2026-11-01 page=3 attempt=1 reason=503 wait=0.63
+2026-12-19 22:34:21,111 INFO HTTP date=2026-11-01 page=3 attempt=2 status=200 elapsed=0.016
+2026-12-19 22:34:21,128 INFO HTTP date=2026-11-01 page=4 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:21,144 INFO HTTP date=2026-11-01 page=5 attempt=1 status=503 elapsed=0.000
+2026-12-19 22:34:21,144 WARNING RETRY date=2026-11-01 page=5 attempt=1 reason=503 wait=0.32
+2026-12-19 22:34:21,467 INFO HTTP date=2026-11-01 page=5 attempt=2 status=200 elapsed=0.000
+2026-12-19 22:34:21,470 INFO EXTRACT date=2026-11-01 pages=5
+2026-12-19 22:34:21,530 INFO SILVER date=2026-11-01 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-01\readings.parquet
+2026-12-19 22:34:21,657 INFO GOLD date=2026-11-01 rows=4
+2026-12-19 22:34:21,919 INFO LOAD date=2026-11-01 upserted=4 table_count=8
+2026-12-19 22:34:21,937 INFO HTTP date=2026-11-02 page=1 attempt=1 status=503 elapsed=0.016
+2026-12-19 22:34:21,937 WARNING RETRY date=2026-11-02 page=1 attempt=1 reason=503 wait=0.51
+2026-12-19 22:34:22,463 INFO HTTP date=2026-11-02 page=1 attempt=2 status=200 elapsed=0.016
+2026-12-19 22:34:22,480 INFO HTTP date=2026-11-02 page=2 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:22,480 INFO HTTP date=2026-11-02 page=3 attempt=1 status=200 elapsed=0.000
+2026-12-19 22:34:22,511 INFO HTTP date=2026-11-02 page=4 attempt=1 status=503 elapsed=0.031
+2026-12-19 22:34:22,511 WARNING RETRY date=2026-11-02 page=4 attempt=1 reason=503 wait=0.08
+2026-12-19 22:34:22,614 INFO HTTP date=2026-11-02 page=4 attempt=2 status=200 elapsed=0.016
+2026-12-19 22:34:22,617 INFO HTTP date=2026-11-02 page=5 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:22,620 INFO EXTRACT date=2026-11-02 pages=5
+2026-12-19 22:34:22,680 INFO SILVER date=2026-11-02 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-02\readings.parquet
+2026-12-19 22:34:22,810 INFO GOLD date=2026-11-02 rows=4
+2026-12-19 22:34:23,065 INFO LOAD date=2026-11-02 upserted=4 table_count=12
+2026-12-19 22:34:23,078 INFO HTTP date=2026-11-03 page=1 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:23,094 INFO HTTP date=2026-11-03 page=2 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:23,110 INFO HTTP date=2026-11-03 page=3 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:23,125 INFO HTTP date=2026-11-03 page=4 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:23,141 INFO HTTP date=2026-11-03 page=5 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:23,141 INFO EXTRACT date=2026-11-03 pages=5
+2026-12-19 22:34:23,202 INFO SILVER date=2026-11-03 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-03\readings.parquet
+2026-12-19 22:34:23,332 INFO GOLD date=2026-11-03 rows=4
+2026-12-19 22:34:23,572 INFO LOAD date=2026-11-03 upserted=4 table_count=12
+2026-12-19 22:34:23,587 INFO HTTP date=2026-11-04 page=1 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:23,603 INFO HTTP date=2026-11-04 page=2 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:23,620 INFO HTTP date=2026-11-04 page=3 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:23,635 INFO HTTP date=2026-11-04 page=4 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:23,651 INFO HTTP date=2026-11-04 page=5 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:23,653 INFO EXTRACT date=2026-11-04 pages=5
+2026-12-19 22:34:23,710 INFO SILVER date=2026-11-04 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-04\readings.parquet
+2026-12-19 22:34:23,840 INFO GOLD date=2026-11-04 rows=4
+2026-12-19 22:34:24,090 INFO LOAD date=2026-11-04 upserted=4 table_count=16
+2026-12-19 22:34:24,114 INFO HTTP date=2026-11-05 page=1 attempt=1 status=503 elapsed=0.016
+2026-12-19 22:34:24,114 WARNING RETRY date=2026-11-05 page=1 attempt=1 reason=503 wait=0.97
+2026-12-19 22:34:25,104 INFO HTTP date=2026-11-05 page=1 attempt=2 status=200 elapsed=0.032
+2026-12-19 22:34:25,120 INFO HTTP date=2026-11-05 page=2 attempt=1 status=429 elapsed=0.015
+2026-12-19 22:34:25,120 WARNING RETRY date=2026-11-05 page=2 attempt=1 reason=429 wait=2.06
+2026-12-19 22:34:27,200 INFO HTTP date=2026-11-05 page=2 attempt=2 status=200 elapsed=0.015
+2026-12-19 22:34:27,217 INFO HTTP date=2026-11-05 page=3 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:27,232 INFO HTTP date=2026-11-05 page=4 attempt=1 status=429 elapsed=0.016
+2026-12-19 22:34:27,232 WARNING RETRY date=2026-11-05 page=4 attempt=1 reason=429 wait=2.14
+2026-12-19 22:34:29,400 INFO HTTP date=2026-11-05 page=4 attempt=2 status=200 elapsed=0.015
+2026-12-19 22:34:29,416 INFO HTTP date=2026-11-05 page=5 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:29,417 INFO EXTRACT date=2026-11-05 pages=5
+2026-12-19 22:34:29,477 INFO SILVER date=2026-11-05 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-05\readings.parquet
+2026-12-19 22:34:29,607 INFO GOLD date=2026-11-05 rows=4
+2026-12-19 22:34:29,852 INFO LOAD date=2026-11-05 upserted=4 table_count=20
+2026-12-19 22:34:29,875 INFO HTTP date=2026-11-06 page=1 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:29,891 INFO HTTP date=2026-11-06 page=2 attempt=1 status=503 elapsed=0.016
+2026-12-19 22:34:29,891 WARNING RETRY date=2026-11-06 page=2 attempt=1 reason=503 wait=0.52
+2026-12-19 22:34:30,433 INFO HTTP date=2026-11-06 page=2 attempt=2 status=200 elapsed=0.016
+2026-12-19 22:34:30,450 INFO HTTP date=2026-11-06 page=3 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:30,465 INFO HTTP date=2026-11-06 page=4 attempt=1 status=503 elapsed=0.016
+2026-12-19 22:34:30,465 WARNING RETRY date=2026-11-06 page=4 attempt=1 reason=503 wait=0.15
+2026-12-19 22:34:30,640 INFO HTTP date=2026-11-06 page=4 attempt=2 status=200 elapsed=0.016
+2026-12-19 22:34:30,657 INFO HTTP date=2026-11-06 page=5 attempt=1 status=503 elapsed=0.015
+2026-12-19 22:34:30,657 WARNING RETRY date=2026-11-06 page=5 attempt=1 reason=503 wait=0.09
+2026-12-19 22:34:30,768 INFO HTTP date=2026-11-06 page=5 attempt=2 status=200 elapsed=0.016
+2026-12-19 22:34:30,770 INFO EXTRACT date=2026-11-06 pages=5
+2026-12-19 22:34:30,830 INFO SILVER date=2026-11-06 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-06\readings.parquet
+2026-12-19 22:34:30,947 INFO GOLD date=2026-11-06 rows=4
+2026-12-19 22:34:31,190 INFO LOAD date=2026-11-06 upserted=4 table_count=24
+2026-12-19 22:34:31,210 INFO HTTP date=2026-11-07 page=1 attempt=1 status=503 elapsed=0.031
+2026-12-19 22:34:31,210 WARNING RETRY date=2026-11-07 page=1 attempt=1 reason=503 wait=0.01
+2026-12-19 22:34:31,241 INFO HTTP date=2026-11-07 page=1 attempt=2 status=200 elapsed=0.031
+2026-12-19 22:34:31,257 INFO HTTP date=2026-11-07 page=2 attempt=1 status=200 elapsed=0.016
+2026-12-19 22:34:31,274 INFO HTTP date=2026-11-07 page=3 attempt=1 status=200 elapsed=0.015
+2026-12-19 22:34:31,289 INFO HTTP date=2026-11-07 page=4 attempt=1 status=503 elapsed=0.016
+2026-12-19 22:34:31,289 WARNING RETRY date=2026-11-07 page=4 attempt=1 reason=503 wait=0.50
+2026-12-19 22:34:31,796 INFO HTTP date=2026-11-07 page=4 attempt=2 status=200 elapsed=0.000
+2026-12-19 22:34:31,813 INFO HTTP date=2026-11-07 page=5 attempt=1 status=503 elapsed=0.016
+2026-12-19 22:34:31,813 WARNING RETRY date=2026-11-07 page=5 attempt=1 reason=503 wait=0.21
+2026-12-19 22:34:32,025 INFO HTTP date=2026-11-07 page=5 attempt=2 status=429 elapsed=0.000
+2026-12-19 22:34:32,025 WARNING RETRY date=2026-11-07 page=5 attempt=2 reason=429 wait=2.08
+2026-12-19 22:34:34,125 INFO HTTP date=2026-11-07 page=5 attempt=3 status=200 elapsed=0.015
+2026-12-19 22:34:34,127 INFO EXTRACT date=2026-11-07 pages=5
+2026-12-19 22:34:34,186 INFO SILVER date=2026-11-07 rows=96 file=C:\Users\Shahla\Documents\Default Project\de-w4-2026201137\data\silver\day=2026-11-07\readings.parquet
+2026-12-19 22:34:34,315 INFO GOLD date=2026-11-07 rows=4
+2026-12-19 22:34:34,575 INFO LOAD date=2026-11-07 upserted=4 table_count=28
+2026-12-19 22:34:34,682 INFO DONE days=7 table_count=28
